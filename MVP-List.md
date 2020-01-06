@@ -1,3 +1,5 @@
+Masher is a song mash-up generator that uses a pre-assembled set of audio files, each an isolated vocal or instrumental stem from a popular song, allowing the user to toggle through them and mix and match at their own pleasure to create unique mash-ups.
+
 # Core functionality
 - Audio interface functions properly
   - Nothing playing initially
