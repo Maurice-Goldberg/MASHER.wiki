@@ -12,6 +12,7 @@ Masher is a song mash-up generator that uses a pre-assembled set of audio files,
   - All audio interfaces all continuously loop
   - Faders for each column that raises and lowers volume for all audio tags in each column
 - Color of background changes depending on the color combinations pressed
+  - Write some sort of algorithm that adds the color hexes together in some unique way
 
 # Additional design ideas
 - Colors lightly strobe in time with music's BPM
