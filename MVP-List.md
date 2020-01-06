@@ -1,6 +1,7 @@
 Masher is a song mash-up generator that uses a pre-assembled set of audio files, each an isolated vocal or instrumental stem from a popular song, allowing the user to toggle through them and mix and match at their own pleasure to create unique mash-ups.
 
 # Core functionality
+- Create 8 isolated track stems each for vocals and instrumentals columns
 - Play/pause button
   - Plays and pauses audio tags all at once
   - Toggles play and pause symbol
