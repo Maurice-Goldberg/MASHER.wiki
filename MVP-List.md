@@ -4,7 +4,7 @@
   - Plays and pauses audio tags all at once when play button is pressed
   - Unmutes track when clicked, muting all other tracks in column
   - All audio interfaces all continuously loop
-  - Faders for each column that raises and lowers volume for all audio tags
+  - Faders for each column that raises and lowers volume for all audio tags in each column
 - Color of background changes depending on the color combinations pressed
 
 # Additional design ideas
