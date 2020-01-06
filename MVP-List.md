@@ -5,7 +5,7 @@ Masher is a song mash-up generator that uses a pre-assembled set of audio files,
 2. Play/pause button
   - Plays and pauses audio tags all at once
   - Toggles play and pause symbol
-3 Track toggle functionality
+3. Track toggle functionality
   - Unmutes track when clicked, muting all other tracks in column
   - Shows track selection in column, unselecting previously selected track
 4. All audio tags continuously loop
