@@ -1,8 +1,12 @@
 # Core functionality
 - Audio interface functions properly
   - Nothing playing initially
-  - Plays and pauses audio tags all at once when play button is pressed
-  - Unmutes track when clicked, muting all other tracks in column
+  - Play/pause button
+    - Plays and pauses audio tags all at once
+    - Toggles play and pause symbol
+  - Track toggle functionality
+    - Unmutes track when clicked, muting all other tracks in column
+    - Shows track selection in column, unselecting previously selected track
   - All audio interfaces all continuously loop
   - Faders for each column that raises and lowers volume for all audio tags in each column
 - Color of background changes depending on the color combinations pressed
